@@ -1,4 +1,4 @@
-# SSH Panel Admin
+# SSH Painel Web
 
 Sistema completo de painel administrativo para gerenciamento de acessos SSH com múltiplos níveis de usuário, integração com Mercado Pago e backup automático.
 
@@ -283,3 +283,6 @@ Este projeto está sob a licença MIT. Veja o arquivo LICENSE para mais detalhes
 ---
 
 **Desenvolvido com ❤️ para gerenciamento profissional de acessos SSH**
+
+contato@cloudjf.com.br
+
